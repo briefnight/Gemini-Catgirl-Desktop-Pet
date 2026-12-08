@@ -1,0 +1,257 @@
+{
+  "schema": 2,
+  "character": "基米奈",
+  "defaultTier": "light",
+  "actions": {
+    "drag_scruff": {
+      "group": "drag",
+      "label": "拎后脖颈拖拽",
+      "loop": true,
+      "align": "center",
+      "id": "drag_scruff",
+      "fps": 48,
+      "frames": 277,
+      "durationMs": 5771,
+      "hd": "hd/drag_scruff.webp",
+      "light": "light/drag_scruff.webp",
+      "hdSha256": "2f0360475769bed67c0789c5d0932c7a027bb99aa72830f47fc64ac0d4ca1ab9",
+      "lightSha256": "b59fd04505cfb37cec0f631b9df7019b24eccc6bf40f509b1f2a03dfc4b6c838",
+      "sourceSha256": "4b948ff1792e769c22fc715dcb60ead1cc63ff0b1d720fcb539a73a8495f1dbb",
+      "frameCount": 277
+    },
+    "idle_01": {
+      "group": "idle",
+      "label": "主待机",
+      "loop": true,
+      "align": "bottom",
+      "id": "idle_01",
+      "fps": 48,
+      "frames": 389,
+      "durationMs": 8104,
+      "hd": "hd/idle_01.webp",
+      "light": "light/idle_01.webp",
+      "hdSha256": "84826b720b82bb01f626917e6fce175d5232a10f8599fbec21d7511653936d15",
+      "lightSha256": "e414b31d560c2335f611ed0692a584d84fd62d9ad04e009af69d848ba5d3ed5e",
+      "sourceSha256": "406c573d1ee42c451261b506b98052715d86181296dbf7acb47863717828789c"
+    },
+    "landing": {
+      "id": "landing",
+      "group": "landing",
+      "label": "松手落地",
+      "loop": false,
+      "fps": 48,
+      "frameCount": 75,
+      "hd": "hd/landing.webp",
+      "light": "light/landing.webp"
+    },
+    "click_meow": {
+      "group": "click",
+      "label": "点击喵喵叫",
+      "loop": false,
+      "align": "bottom",
+      "id": "click_meow",
+      "fps": 48,
+      "frames": 187,
+      "durationMs": 3896,
+      "hd": "hd/click_meow.webp",
+      "light": "light/click_meow.webp",
+      "hdSha256": "8d5c07cc37e9a4b22613203eafc468e6ab6040f19b056b3bbc486a86b5d396e9",
+      "lightSha256": "eccfb99ca30830b01e1da7d7e77769d70b5cba1132ab777df59763c663156483",
+      "sourceSha256": "832f1cbb0a3c04a81609f30e55d7b0f1c934060952766301bccf9c5864cd6dd7"
+    },
+    "work_pc": {
+      "group": "work",
+      "label": "用电脑工作",
+      "loop": true,
+      "sustained": true,
+      "align": "bottom",
+      "id": "work_pc",
+      "fps": 48,
+      "frames": 392,
+      "durationMs": 8167,
+      "hd": "hd/work_pc.webp",
+      "light": "light/work_pc.webp",
+      "hdSha256": "44218f33cf3f1d0eb70c6981307a43da51917a6233b16a4e1bffef05dbf7c716",
+      "lightSha256": "96badc68839c89a8caee0fb4b5fd6201d1443c13759f31ff9dbbd78ca6a09c9f",
+      "sourceSha256": "0688b2ab1b5cddb4af6391ee81c79f9baf886d9cba8e5e1ebe5692e2741c50c3",
+      "sustainedProfile": {
+        "loopStart": 88,
+        "loopEnd": 188,
+        "totalFrames": 392
+      }
+    },
+    "secret_hiss": {
+      "group": "secret",
+      "label": "小猫哈气（隐藏）",
+      "loop": false,
+      "align": "bottom",
+      "id": "secret_hiss",
+      "fps": 48,
+      "frames": 181,
+      "durationMs": 3771,
+      "hd": "hd/secret_hiss.webp",
+      "light": "light/secret_hiss.webp",
+      "hdSha256": "541507295dfa7cf1616505f361e6011538e3becbd198350ef80cd52f69d198c1",
+      "lightSha256": "8a26a58d0beab9f2ff363be32e1588e1ccd288c119d0b0022ac9e7c69f9359e4",
+      "sourceSha256": "efa407881eda175653597011ab2ec53dec32ce4a56c16ef7a5ba23f6beab0911"
+    },
+    "idle_sleep_loop": {
+      "id": "idle_sleep_loop",
+      "group": "sleep",
+      "label": "趴地上睡觉",
+      "loop": true,
+      "fps": 48,
+      "frameCount": 377,
+      "hd": "hd/idle_sleep_loop.webp",
+      "light": "light/idle_sleep_loop.webp"
+    },
+    "idle_sleep_enter": {
+      "id": "idle_sleep_enter",
+      "group": "sleep",
+      "label": "趴下入睡",
+      "loop": false,
+      "fps": 48,
+      "frameCount": 152,
+      "hd": "hd/idle_sleep_enter.webp",
+      "light": "light/idle_sleep_enter.webp"
+    },
+    "idle_sleep_wake": {
+      "id": "idle_sleep_wake",
+      "group": "sleep",
+      "label": "揉眼醒来",
+      "loop": false,
+      "fps": 48,
+      "frameCount": 221,
+      "hd": "hd/idle_sleep_wake.webp",
+      "light": "light/idle_sleep_wake.webp"
+    },
+    "idle_lick_paw": {
+      "id": "idle_lick_paw",
+      "group": "idle_habit",
+      "label": "像猫一样舔爪子",
+      "loop": false,
+      "fps": 48,
+      "frameCount": 293,
+      "hd": "hd/idle_lick_paw.webp",
+      "light": "light/idle_lick_paw.webp"
+    },
+    "chase_left": {
+      "id": "chase_left",
+      "group": "chase",
+      "label": "向左追光标",
+      "loop": true,
+      "fps": 48,
+      "frameCount": 80,
+      "hd": "hd/chase_left.webp",
+      "light": "light/chase_left.webp"
+    },
+    "chase_right": {
+      "id": "chase_right",
+      "group": "chase",
+      "label": "向右追光标",
+      "loop": true,
+      "fps": 48,
+      "frameCount": 126,
+      "hd": "hd/chase_right.webp",
+      "light": "light/chase_right.webp"
+    },
+    "move_run_left": {
+      "id": "move_run_left",
+      "group": "move",
+      "label": "向左小跑",
+      "loop": true,
+      "fps": 48,
+      "frameCount": 112,
+      "hd": "hd/move_run_left.webp",
+      "light": "light/move_run_left.webp"
+    },
+    "move_run_right": {
+      "id": "move_run_right",
+      "group": "move",
+      "label": "向右小跑",
+      "loop": true,
+      "fps": 48,
+      "frameCount": 112,
+      "hd": "hd/move_run_right.webp",
+      "light": "light/move_run_right.webp"
+    },
+    "move_walk_left": {
+      "id": "move_walk_left",
+      "group": "move",
+      "label": "向左散步",
+      "loop": true,
+      "fps": 48,
+      "frameCount": 66,
+      "hd": "hd/move_walk_left.webp",
+      "light": "light/move_walk_left.webp"
+    },
+    "move_walk_right": {
+      "id": "move_walk_right",
+      "group": "move",
+      "label": "向右散步",
+      "loop": true,
+      "fps": 48,
+      "frameCount": 61,
+      "hd": "hd/move_walk_right.webp",
+      "light": "light/move_walk_right.webp"
+    },
+    "edge_peek": {
+      "id": "edge_peek",
+      "group": "edge",
+      "label": "贴边探头",
+      "loop": true,
+      "fps": 48,
+      "frameCount": 253,
+      "hd": "hd/edge_peek.webp",
+      "light": "light/edge_peek.webp"
+    },
+    "idle_nod_off": {
+      "id": "idle_nod_off",
+      "group": "idle_habit",
+      "label": "打瞌睡小鸡啄米",
+      "loop": false,
+      "fps": 48,
+      "frameCount": 345,
+      "hd": "hd/idle_nod_off.webp",
+      "light": "light/idle_nod_off.webp"
+    },
+    "idle_eat_fish": {
+      "id": "idle_eat_fish",
+      "group": "idle_habit",
+      "label": "吃小鱼干（完整三段一体）",
+      "loop": false,
+      "fps": 48,
+      "frameCount": 681,
+      "hd": "hd/idle_eat_fish.webp",
+      "light": "light/idle_eat_fish.webp"
+    },
+    "idle_cardboard_box": {
+      "id": "idle_cardboard_box",
+      "group": "idle_habit",
+      "label": "钻纸箱发呆",
+      "loop": true,
+      "fps": 48,
+      "frameCount": 477,
+      "hd": "hd/idle_cardboard_box.webp",
+      "light": "light/idle_cardboard_box.webp"
+    },
+    "music_speaker": {
+      "id": "music_speaker",
+      "group": "music",
+      "label": "听歌小音箱唱歌（三段一体）",
+      "loop": true,
+      "sustained": true,
+      "align": "bottom",
+      "fps": 48,
+      "frameCount": 685,
+      "sustainedProfile": {
+        "loopStart": 270,
+        "loopEnd": 480,
+        "totalFrames": 685,
+        "loopSpeed": 0.6
+      },
+      "hd": "hd/music_speaker.webp",
+      "light": "light/music_speaker.webp"
+    }
+  }
+}
