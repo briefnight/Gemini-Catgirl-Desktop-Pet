@@ -277,6 +277,25 @@ class TestCoreLogic(unittest.TestCase):
         _, ended_exit = anim._current_clip_frame_index(clip, anim._exit_start_ts + 0.5)
         self.assertTrue(ended_exit)
 
+        # 3) 验证字节级 LRU 预算淘汰（确保多动作轮播不会无限吃内存）
+        lib_mem = AnimationLibrary("light", max_cache_mb=64, initial_render_px=256)
+        lib_mem._clear_all_caches(bump_gen=True)
+        for i in range(5):
+            big_clip = ActionClip(
+                action_id=f"fake_{i}",
+                label=f"fake_{i}",
+                loop=True,
+                fps=48,
+                frames=[QPixmap(256, 256)],
+                memory_bytes=25 * 1024 * 1024,
+            )
+            lib_mem._evict_if_needed(big_clip.memory_bytes, protect_action=big_clip.action_id)
+            lib_mem._cache[big_clip.action_id] = big_clip
+            lib_mem._cached_bytes_total += big_clip.memory_bytes
+        self.assertLessEqual(lib_mem.cached_memory_bytes(), 64 * 1024 * 1024)
+        self.assertIn("fake_4", lib_mem._cache)
+        self.assertNotIn("fake_0", lib_mem._cache)
+
     def test_qt_windows_offscreen_smoke(self) -> None:
         os.environ["QT_QPA_PLATFORM"] = "offscreen"
         with tempfile.TemporaryDirectory() as td:

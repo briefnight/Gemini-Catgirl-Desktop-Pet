@@ -45,7 +45,12 @@ class JiminaiApplication:
 
         self.config = AppConfig.load()
         self.store = LocalStore()
-        self.library = AnimationLibrary(self.config.quality_tier)
+        primary_screen = qt_app.primaryScreen()
+        init_dpr = float(primary_screen.devicePixelRatio()) if primary_screen is not None else 1.0
+        self.library = AnimationLibrary(
+            self.config.quality_tier,
+            initial_render_px=int(round(self.config.pet_size * init_dpr)),
+        )
         self.audio = AudioManager(enabled=self.config.audio_enabled, volume=self.config.audio_volume)
 
         self.monitor = DualActivityMonitor(

@@ -45,11 +45,11 @@ class PetWindow(QWidget):
         self.config = config
         self.library = library
         self.audio = audio
-        self.animator = PetAnimator(library)
-        self.animator.play("idle_01", loop=True)
-
         self._size = max(100, min(480, int(config.pet_size)))
         self.setFixedSize(self._size, self._size)
+        self.library.set_render_target(self._size, self.devicePixelRatioF())
+        self.animator = PetAnimator(library)
+        self.animator.play("idle_01", loop=True)
 
         # 交互状态
         self._press_global: QPoint | None = None
@@ -117,6 +117,7 @@ class PetWindow(QWidget):
         old_bottom = self.y() + self._size
         self._size = clamped
         self.setFixedSize(self._size, self._size)
+        self.library.set_render_target(self._size, self.devicePixelRatioF())
         avail = self._screen_avail()
         nx = max(avail.left(), min(avail.right() - self._size, old_cx - self._size // 2))
         ny = max(avail.top(), min(avail.bottom() - self._size, old_bottom - self._size))

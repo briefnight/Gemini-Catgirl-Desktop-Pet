@@ -1,6 +1,6 @@
 ; 基米奈猫娘桌宠 Windows 图形化安装向导脚本 (Inno Setup 6)
 #define MyAppName "基米奈桌宠"
-#define MyAppVersion "1.1.0"
+#define MyAppVersion "1.1.1"
 #define MyAppExeName "JiminaiPet.exe"
 
 [Setup]

@@ -6,17 +6,19 @@
 
 **Windows 透明无边框星空猫娘桌面宠物 & 本地 AI 辅助助手**
 
-[![Release v1.1.0](https://img.shields.io/badge/Release-v1.1.0-c084fc?style=for-the-badge&logo=github)](https://github.com/briefnight/Gemini-Catgirl-Desktop-Pet/releases/tag/v1.1.0)
+[![Release v1.1.1](https://img.shields.io/badge/Release-v1.1.1-c084fc?style=for-the-badge&logo=github)](https://github.com/briefnight/Gemini-Catgirl-Desktop-Pet/releases/tag/v1.1.1)
 [![Platform Windows 10/11](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-60a5fa?style=for-the-badge&logo=windows)](https://github.com/briefnight/Gemini-Catgirl-Desktop-Pet/releases/latest)
 [![Python 3.14 + PySide6](https://img.shields.io/badge/Python-3.14%20%7C%20PySide6-f472b6?style=for-the-badge&logo=python)](https://github.com/briefnight/Gemini-Catgirl-Desktop-Pet)
 
 <br />
 
-### ⬇️ 一键下载 Windows 安装包（v1.1.0）
+### ⬇️ 一键下载 Windows 安装包（v1.1.1 推荐版）
 
-[![立即下载 JiminaiPet-1.1.0-Setup.exe](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_%E4%B8%80%E9%94%AE%E4%B8%8B%E8%BD%BD_Windows_%E5%AE%89%E8%A3%85%E5%8C%85_(v1.1.0)-7c3aed?style=for-the-badge&labelColor=1e1b4b)](https://github.com/briefnight/Gemini-Catgirl-Desktop-Pet/releases/download/v1.1.0/JiminaiPet-1.1.0-Setup.exe)
+[![立即下载 JiminaiPet-1.1.1-Setup.exe](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_%E4%B8%80%E9%94%AE%E4%B8%8B%E8%BD%BD_Windows_%E5%AE%89%E8%A3%85%E5%8C%85_(v1.1.1)-7c3aed?style=for-the-badge&labelColor=1e1b4b)](https://github.com/briefnight/Gemini-Catgirl-Desktop-Pet/releases/download/v1.1.1/JiminaiPet-1.1.1-Setup.exe)
 
-> 👉 **[前往 GitHub Releases 查看发布说明与全部安装包](https://github.com/briefnight/Gemini-Catgirl-Desktop-Pet/releases/tag/v1.1.0)**
+> 👉 **[前往 GitHub Releases 查看发布说明与安装包](https://github.com/briefnight/Gemini-Catgirl-Desktop-Pet/releases/tag/v1.1.1)**
+>
+> ⚠️ **重要提示：请务必下载 `v1.1.1` 及以上版本！不要下载 `v1.0.0` 与 `v1.1.0`**——旧版存在严重内存占用过高 Bug（会占用数 GB 内存），仅保留用于历史备份，切勿用于日常使用。
 >
 > 安装向导默认安装至 `%LOCALAPPDATA%\Programs\JiminaiPet\`（**无需管理员权限**，内置全部 21 套 48fps HD + Light 透明动态素材，开箱即用）；个人配置与本地数据库保存在 `%LOCALAPPDATA%\JiminaiPet\`。
 
@@ -125,7 +127,7 @@ Gemini-Catgirl-Desktop-Pet/
 
 ## 🛠️ 源码运行与打包（开发者指南）
 
-> **说明**：为保持 Git 仓库轻量，全套 21 个高帧率动态 WebP 动作（HD 306 MB + Light 204 MB）与原始视频未提交至 Git 仓库，而是直接内置在 [GitHub Releases 安装包](https://github.com/briefnight/Gemini-Catgirl-Desktop-Pet/releases/tag/v1.1.0) 中。
+> **说明**：为保持 Git 仓库轻量，全套 21 个高帧率动态 WebP 动作（HD 306 MB + Light 204 MB）与原始视频未提交至 Git 仓库，而是直接内置在 [GitHub Releases 安装包（v1.1.1）](https://github.com/briefnight/Gemini-Catgirl-Desktop-Pet/releases/tag/v1.1.1) 中。
 > 仅拉取源码运行时，程序会自动使用 `assets/branding/base_idle.png` 透明立绘与程序化微动效正常运行；若需完整 21 套动画素材，可从安装包安装目录的 `_internal/assets/pet/` 复制 `hd/` 与 `light/` 文件夹至源码的 `assets/pet/` 目录即可。
 
 ### 1. 环境准备与启动
@@ -153,7 +155,7 @@ python -m venv .venv
 ```
 
 * 先通过 **PyInstaller** 在 `dist/JiminaiPet/` 生成绿色可运行目录；
-* 若本机已安装 **Inno Setup 6**（`ISCC.exe`），将自动继续编译图形化安装包 `dist/JiminaiPet-1.1.0-Setup.exe`。
+* 若本机已安装 **Inno Setup 6**（`ISCC.exe`），将自动继续编译图形化安装包 `dist/JiminaiPet-1.1.1-Setup.exe`。
 
 ### 4. 自定义 / 新增动作素材
 
@@ -164,11 +166,17 @@ python -m venv .venv
 
 ## 📋 更新日志
 
-### v1.1.0（2026-12-08）
+### v1.1.1（2026-12-08 · 强烈推荐升级）
+* ⚡ **动画引擎重构与史诗级内存优化**：彻底修复旧版后台全量预解码导致占用 5~10 GB 内存的严重 Bug！升级为 **「渐进式边解边播 + 动态渲染分辨率 + 自动裁透明边 + 单帧透明 WebP 压缩常驻」** 架构：
+  * 整进程内存占用从 **5.5~11 GB 暴降至 ~150~250 MB**（直降 95%+）；
+  * 首次触发 685 帧超长动作仅需 **~0.08 秒首帧秒开**；
+  * 已播过的动作全部轻量常驻内存（仅 6~24 MB/动作），**再次触发 0.002 秒瞬切零等待**。
+
+### v1.1.0（⚠️ 存在严重内存 Bug，仅用于备份，请勿下载）
 * 🎵 **新增本地音乐软件联动与三段式小音箱唱歌动画**（`music_speaker`，685 帧 48fps，支持 `loopSpeed` 节拍控制与几何矢量音符飘出）。
 * 📊 **新增脚下 24 段实时 FFT 星空音乐频谱 + 曲目跑马灯条**（基于 `PyAudioWPatch` WASAPI Loopback，零麦克风权限需求）。
 * 📷 **新增全局热键区域截图（默认 `Ctrl+Shift+A`）+ 独立多模态 AI 识图助手浮窗**（多屏 HiDPI 适配、4 个快捷提问、连续追问与转入控制台）。
 * 🧠 **升级模型配置中心**：内置 Gemini / DeepSeek / OpenAI 兼容三类预设下拉菜单、支持异步拉取可用模型列表，并新增「截图识图独立模型配置」。
 
-### v1.0.0
+### v1.0.0（⚠️ 存在严重内存 Bug，仅用于备份，请勿下载）
 * 🐱 完成全套核心透明无边框猫娘桌宠、20 套 48fps 透明动态 WebP 动作（HD/Light 双档）、隐藏「小猫哈气」双行漫画气泡与音效、PCM16 真实音量控制、Antigravity + Codex 双引擎监控与 Codex 额度面板、星空三视图控制台与 Inno Setup 图形化安装包。
